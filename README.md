@@ -1,6 +1,7 @@
 # Task 1: Data Cleaning (CodSoft Data Analytics Internship)
 
 **Dataset:** Titanic
+
 **Tools:** Python, Pandas, Google Colab
 
 ## Steps
